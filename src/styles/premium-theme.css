@@ -1,0 +1,168 @@
+/* Premium Theme Styles */
+:root {
+  --color-bg-primary: #0A192F;
+  --color-bg-secondary: #1C1C1C;
+  --color-text-primary: #EAEAEA;
+  --color-accent: #D4AF37;
+  --color-secondary: #2EC4B6;
+  --transition-speed: 0.3s;
+  --border-radius: 1rem;
+}
+
+/* Apply premium theme to body */
+.premium {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: 'Inter', 'Poppins', 'SF Pro', system-ui, sans-serif;
+}
+
+/* Glassmorphism Card */
+.glass-card {
+  background: rgba(28, 28, 28, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(234, 234, 234, 0.1);
+  border-radius: var(--border-radius);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  transition: all var(--transition-speed) ease;
+}
+
+.glass-card:hover {
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Premium Button */
+.btn-premium {
+  background: linear-gradient(90deg, var(--color-bg-secondary) 0%, var(--color-bg-primary) 100%);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  transition: all var(--transition-speed) ease;
+}
+
+.btn-premium:hover {
+  background: linear-gradient(90deg, var(--color-bg-primary) 0%, var(--color-bg-secondary) 100%);
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Premium Charts */
+.premium-chart {
+  background: rgba(28, 28, 28, 0.2);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  border: 1px solid rgba(234, 234, 234, 0.1);
+}
+
+.premium-chart .recharts-cartesian-grid-horizontal line,
+.premium-chart .recharts-cartesian-grid-vertical line {
+  stroke: rgba(234, 234, 234, 0.1);
+  stroke-width: 0.5;
+}
+
+/* Premium Table */
+.premium-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.premium-table th {
+  background-color: rgba(28, 28, 28, 0.5);
+  color: var(--color-accent);
+  font-weight: 600;
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 1px solid rgba(234, 234, 234, 0.1);
+}
+
+.premium-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(234, 234, 234, 0.05);
+  transition: all var(--transition-speed) ease;
+}
+
+.premium-table tr:hover td {
+  background-color: rgba(28, 28, 28, 0.3);
+}
+
+/* Premium Scrollbar */
+.premium ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.premium ::-webkit-scrollbar-track {
+  background: rgba(28, 28, 28, 0.2);
+  border-radius: 10px;
+}
+
+.premium ::-webkit-scrollbar-thumb {
+  background: var(--color-accent);
+  border-radius: 10px;
+}
+
+.premium ::-webkit-scrollbar-thumb:hover {
+  background: var(--color-secondary);
+}
+
+/* Premium Inputs */
+.premium-input {
+  background: rgba(28, 28, 28, 0.3);
+  border: 1px solid rgba(234, 234, 234, 0.1);
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  color: var(--color-text-primary);
+  transition: all var(--transition-speed) ease;
+}
+
+.premium-input:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+}
+
+/* Premium Headings */
+.premium h1, .premium h2, .premium h3, .premium h4, .premium h5, .premium h6 {
+  color: var(--color-text-primary);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.premium h1 {
+  font-size: 2.5rem;
+}
+
+.premium h2 {
+  font-size: 2rem;
+}
+
+.premium h3 {
+  font-size: 1.75rem;
+}
+
+/* Premium Badge */
+.premium-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background-color: rgba(46, 196, 182, 0.2);
+  color: var(--color-secondary);
+  border: 1px solid rgba(46, 196, 182, 0.3);
+}
+
+.premium-badge.gold {
+  background-color: rgba(212, 175, 55, 0.2);
+  color: var(--color-accent);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
